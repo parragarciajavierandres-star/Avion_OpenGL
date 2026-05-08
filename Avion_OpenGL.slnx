@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Avion_OpenGL/Avion_OpenGL.vcxproj" Id="d58d6e06-fafa-457d-8424-db89c8373076" />
+</Solution>
